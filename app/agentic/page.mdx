@@ -377,7 +377,7 @@ A customer may change a budget, rollout, or integration because of your advice. 
 
 ## Clean up a setup you already use (and automate drift detection)
 
-Sometimes the agent confidently repeats bad material from its own files. I call this **context poisoning**:
+Sometimes the agent confidently repeats bad material from its own files, an example of **context poisoning**:
 
 - A `SKILL.md` containing a hardcoded sample figure (for example, `"target payback is 6 months"` or `"baseline usage is 450 seats"`) that the agent later cites as a real customer's metric.
 - A pasted export or screenshot summary sitting in `customers/<account>.md` for months without a `#date:YYYY-MM-DD` tag.
