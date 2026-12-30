@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import TransitMap from './transit-map';
 
 export const metadata: Metadata = {
   title: 'Seoul Transit Heat Map',
@@ -16,18 +17,7 @@ export default function SeoulTransitPage() {
         travel times. Trips can begin at nearby stations, including
         Gyeongbokgung (Line 3) and Gwanghwamun (Line 5).
       </p>
-      <iframe
-        src="/seoul-transit-map.html"
-        title="Interactive Seoul transit-time map"
-        style={{
-          display: 'block',
-          border: 0,
-          width: 'min(850px, calc(100vw - 20px))',
-          height: 'min(780px, calc(85vw + 100px))',
-          marginLeft: '50%',
-          transform: 'translateX(-50%)',
-        }}
-      />
+      <TransitMap />
       <p className="text-sm">
         <a className="underline" href="/seoul-transit-map.html" target="_blank" rel="noreferrer">
           Open the map in a separate tab
